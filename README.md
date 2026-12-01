@@ -87,7 +87,7 @@ The order can be adapted to match the Cisco course currently being studied.
 
 ## Repository Structure
 
-\`\`\`text
+```text
 networking-fundamentals/
 ├── README.md
 ├── LICENSE
@@ -118,7 +118,7 @@ networking-fundamentals/
 │   └── linux-networking.md
 └── diagrams/
     └── network-communication-flow.md
-\`\`\`
+```
 
 ## Goals
 
