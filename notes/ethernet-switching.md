@@ -22,7 +22,7 @@ A typical Ethernet header contains destination and source MAC addresses. The FCS
 
 ## 3. MAC addresses
 
-A conventional Ethernet MAC address is 48 bits and is commonly written as six hexadecimal pairs, for example \`00:1A:2B:3C:4D:5E\`.
+A conventional Ethernet MAC address is 48 bits and is commonly written as six hexadecimal pairs, for example `00:1A:2B:3C:4D:5E`.
 
 A MAC address identifies a network interface on a local link. It is not the same as an IP address, which provides logical addressing for communication across networks.
 
