@@ -14,19 +14,19 @@ From PC-A, run these tests in order:
 
 1. Test the local TCP/IP loopback address:
 
-   \`ping 127.0.0.1\`
+   `ping 127.0.0.1`
 
 2. Test the local PC address:
 
-   \`ping 192.168.10.10\`
+   `ping 192.168.10.10`
 
 3. Test the default gateway:
 
-   \`ping 192.168.10.1\`
+   `ping 192.168.10.1`
 
 4. Test the remote PC:
 
-   \`ping 192.168.20.10\`
+   `ping 192.168.20.10`
 
 Record the result of each test before changing any settings.
 
