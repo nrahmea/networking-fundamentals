@@ -8,24 +8,24 @@ An IPv6 address is written in hexadecimal and divided into eight groups of 16 bi
 
 Example:
 
-\`2001:0db8:0000:0000:0000:0000:0000:0001\`
+`2001:0db8:0000:0000:0000:0000:0000:0001`
 
-The prefix \`2001:db8::/32\` is reserved for documentation examples and should not be used as a real public network assignment.
+The prefix `2001:db8::/32` is reserved for documentation examples and should not be used as a real public network assignment.
 
 ## 2. Shortening IPv6 addresses
 
 IPv6 provides two common shortening rules:
 
-1. Leading zeros in a group can be omitted. For example, \`0db8\` becomes \`db8\`.
-2. One consecutive sequence of zero groups can be replaced by \`::\`. This can be used only once in an address.
+1. Leading zeros in a group can be omitted. For example, `0db8` becomes `db8`.
+2. One consecutive sequence of zero groups can be replaced by `::`. This can be used only once in an address.
 
 The example above can be shortened to:
 
-\`2001:db8::1\`
+`2001:db8::1`
 
 ## 3. Prefix length
 
-IPv6 uses prefix notation, similar to CIDR in IPv4. For example, \`2001:db8:1234:1::/64\` means the first 64 bits are the network prefix.
+IPv6 uses prefix notation, similar to CIDR in IPv4. For example, `2001:db8:1234:1::/64` means the first 64 bits are the network prefix.
 
 A /64 is common for IPv6 end-user LANs, especially when using SLAAC, but not every IPv6 network uses a /64 for every purpose.
 
@@ -33,11 +33,11 @@ A /64 is common for IPv6 end-user LANs, especially when using SLAAC, but not eve
 
 | Type | Example / prefix | Purpose |
 |---|---|---|
-| Global unicast | \`2000::/3\` | Globally routable unicast addressing |
-| Link-local | \`fe80::/10\` | Communication on the local link |
-| Unique local | \`fc00::/7\` | Private internal addressing |
-| Loopback | \`::1/128\` | A device referring to itself |
-| Unspecified | \`::/128\` | Represents the absence of an address |
+| Global unicast | `2000::/3` | Globally routable unicast addressing |
+| Link-local | `fe80::/10` | Communication on the local link |
+| Unique local | `fc00::/7` | Private internal addressing |
+| Loopback | `::1/128` | A device referring to itself |
+| Unspecified | `::/128` | Represents the absence of an address |
 
 A device normally creates a link-local address on an IPv6-enabled interface.
 
@@ -62,7 +62,7 @@ IPv6 does not use broadcast. It uses multicast for functions that might otherwis
 ## 7. Key takeaways
 
 - IPv6 addresses are 128 bits long and written in hexadecimal.
-- Leading zeros can be omitted and one sequence of zero groups can be shortened using \`::\`.
+- Leading zeros can be omitted and one sequence of zero groups can be shortened using `::`.
 - Prefix lengths identify the network portion of an address.
 - Link-local, global unicast and unique local addresses serve different purposes.
 - IPv6 uses NDP rather than ARP.
