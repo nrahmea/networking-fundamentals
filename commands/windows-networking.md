@@ -6,35 +6,35 @@ Run commands in Command Prompt or PowerShell. Some commands may require administ
 
 | Command | Purpose |
 |---|---|
-| \`ipconfig\` | Shows basic IP configuration |
-| \`ipconfig /all\` | Shows detailed adapter configuration, including DNS and DHCP information |
-| \`ipconfig /release\` | Releases a DHCP IPv4 lease |
-| \`ipconfig /renew\` | Requests a DHCP IPv4 lease |
-| \`ipconfig /flushdns\` | Clears the local DNS resolver cache |
-| \`ping 192.168.1.1\` | Tests ICMP reachability to an address |
-| \`tracert example.com\` | Shows the route path toward a destination |
-| \`nslookup example.com\` | Queries DNS |
-| \`arp -a\` | Displays the IPv4 ARP cache |
-| \`route print\` | Displays the IP routing table |
-| \`netstat -ano\` | Shows network connections and listening ports, with process IDs |
+| `ipconfig` | Shows basic IP configuration |
+| `ipconfig /all` | Shows detailed adapter configuration, including DNS and DHCP information |
+| `ipconfig /release` | Releases a DHCP IPv4 lease |
+| `ipconfig /renew` | Requests a DHCP IPv4 lease |
+| `ipconfig /flushdns` | Clears the local DNS resolver cache |
+| `ping 192.168.1.1` | Tests ICMP reachability to an address |
+| `tracert example.com` | Shows the route path toward a destination |
+| `nslookup example.com` | Queries DNS |
+| `arp -a` | Displays the IPv4 ARP cache |
+| `route print` | Displays the IP routing table |
+| `netstat -ano` | Shows network connections and listening ports, with process IDs |
 
 ## Example workflow
 
 To inspect a computer's network configuration:
 
-\`\`\`powershell
+```powershell
 ipconfig /all
 route print
 arp -a
-\`\`\`
+```
 
 To test a DNS name and a route:
 
-\`\`\`powershell
+```powershell
 nslookup example.com
 ping example.com
 tracert example.com
-\`\`\`
+```
 
 ## Important notes
 
