@@ -29,25 +29,25 @@ The example reserves the lower range for the gateway and devices that may use st
 1. Build and cable the topology.
 2. Configure the router's LAN interface. Adjust the interface name to match your router model.
 
-\`\`\`text
+```text
 enable
 configure terminal
 interface gigabitEthernet 0/0
 ip address 192.168.20.1 255.255.255.0
 no shutdown
 exit
-\`\`\`
+```
 
 3. Exclude addresses that should not be handed out dynamically and create a DHCP pool.
 
-\`\`\`text
+```text
 ip dhcp excluded-address 192.168.20.1 192.168.20.49
 ip dhcp pool OFFICE-LAN
 network 192.168.20.0 255.255.255.0
 default-router 192.168.20.1
 exit
 end
-\`\`\`
+```
 
 4. On each PC, open **Desktop → IP Configuration** and select **DHCP**.
 5. Check that each PC receives an address in the configured range, the correct subnet mask and the default gateway.
@@ -57,11 +57,11 @@ end
 
 On the router, use the commands supported by the Packet Tracer device:
 
-\`\`\`text
+```text
 show ip dhcp binding
 show ip dhcp pool
 show ip interface brief
-\`\`\`
+```
 
 The DHCP binding table should show the addresses leased to clients.
 
@@ -69,12 +69,12 @@ The DHCP binding table should show the addresses leased to clients.
 
 If you add and configure a DNS server in the topology, you can also include its address in the DHCP pool:
 
-\`\`\`text
+```text
 configure terminal
 ip dhcp pool OFFICE-LAN
 dns-server 192.168.20.10
 end
-\`\`\`
+```
 
 Only use that DNS address if a DNS service is actually configured at that address.
 
