@@ -28,14 +28,14 @@ Check:
 
 | Command | Purpose |
 |---|---|
-| \`ipconfig /all\` (Windows) | Shows detailed Windows IP configuration |
-| \`ip addr\` (Linux) | Shows interface addresses |
-| \`ip route\` (Linux) | Shows the Linux routing table |
-| \`ping\` | Tests IP reachability and round-trip response using ICMP where permitted |
-| \`tracert\` (Windows) / \`traceroute\` (Linux) | Shows the route path as observed by the tool |
-| \`nslookup\` / \`dig\` | Queries DNS |
-| \`arp -a\` (Windows) | Displays the IPv4 ARP cache |
-| \`ip neigh\` (Linux) | Displays the neighbor table |
+| `ipconfig /all` (Windows) | Shows detailed Windows IP configuration |
+| `ip addr` (Linux) | Shows interface addresses |
+| `ip route` (Linux) | Shows the Linux routing table |
+| `ping` | Tests IP reachability and round-trip response using ICMP where permitted |
+| `tracert` (Windows) / `traceroute` (Linux) | Shows the route path as observed by the tool |
+| `nslookup` / `dig` | Queries DNS |
+| `arp -a` (Windows) | Displays the IPv4 ARP cache |
+| `ip neigh` (Linux) | Displays the neighbor table |
 
 A failed ping does not always prove a destination is down. Firewalls and network policies may block ICMP while allowing other traffic.
 
@@ -45,10 +45,10 @@ For a device that cannot reach a website:
 
 1. Check that the device is connected to Ethernet or Wi-Fi.
 2. Check its IP configuration.
-3. Test the local TCP/IP stack using \`ping 127.0.0.1\` on IPv4.
+3. Test the local TCP/IP stack using `ping 127.0.0.1` on IPv4.
 4. Test the local gateway address.
 5. Test a known reachable IP address outside the local network, if permitted.
-6. Query the website's domain with \`nslookup\` or \`dig\`.
+6. Query the website's domain with `nslookup` or `dig`.
 7. Compare access by IP and by domain name, remembering that HTTPS websites may rely on hostnames and certificates.
 8. Check firewall, proxy, VPN and routing settings if necessary.
 
