@@ -29,19 +29,19 @@ No default gateway is required for this same-subnet exercise.
 2. Open the DNS server and select **Services → DNS**.
 3. Turn the DNS service on.
 4. Add an A record:
-   - Name: \`intranet.example.test\`
-   - Address: \`192.168.30.20\`
+   - Name: `intranet.example.test`
+   - Address: `192.168.30.20`
 5. If using a separate web server, open it and enable its HTTP service.
-6. On the client PC, set the DNS server address to \`192.168.30.10\`.
+6. On the client PC, set the DNS server address to `192.168.30.10`.
 7. First test connectivity to the web server by IP address:
 
-   \`ping 192.168.30.20\`
+   `ping 192.168.30.20`
 
 8. Then test name resolution:
 
-   \`ping intranet.example.test\`
+   `ping intranet.example.test`
 
-9. If the Packet Tracer PC supports its web browser, enter \`http://intranet.example.test\`.
+9. If the Packet Tracer PC supports its web browser, enter `http://intranet.example.test`.
 
 ## Troubleshooting exercise
 
@@ -53,7 +53,7 @@ Observe the difference between:
 
 ## Expected result
 
-The client should resolve \`intranet.example.test\` to \`192.168.30.20\`. If HTTP is enabled and supported by the client, the browser should reach the web server using the hostname.
+The client should resolve `intranet.example.test` to `192.168.30.20`. If HTTP is enabled and supported by the client, the browser should reach the web server using the hostname.
 
 ## Notes
 
