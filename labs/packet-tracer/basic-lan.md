@@ -17,7 +17,7 @@ Build a small wired LAN with two PCs and a switch. Configure the PCs with IPv4 a
 | PC-A | 192.168.10.10 | 255.255.255.0 |
 | PC-B | 192.168.10.11 | 255.255.255.0 |
 
-Both devices are in the network \`192.168.10.0/24\`. A default gateway is not required for communication within this same subnet.
+Both devices are in the network `192.168.10.0/24`. A default gateway is not required for communication within this same subnet.
 
 ## Steps
 
@@ -29,11 +29,11 @@ Both devices are in the network \`192.168.10.0/24\`. A default gateway is not re
 6. Configure PC-B with its address and subnet mask.
 7. On PC-A, open **Desktop → Command Prompt** and run:
 
-   \`ping 192.168.10.11\`
+   `ping 192.168.10.11`
 
 8. On PC-B, test the reverse direction:
 
-   \`ping 192.168.10.10\`
+   `ping 192.168.10.10`
 
 ## Expected result
 
