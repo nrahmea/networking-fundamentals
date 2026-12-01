@@ -30,7 +30,7 @@ Connect PC-A to Switch-A, Switch-A to Router interface G0/0, Router interface G0
 2. Configure PC-A and PC-B using **Desktop → IP Configuration**.
 3. On the router, open the CLI and enter the interface configuration below. Adjust interface names if necessary.
 
-\`\`\`text
+```text
 enable
 configure terminal
 interface gigabitEthernet 0/0
@@ -41,25 +41,25 @@ interface gigabitEthernet 0/1
 ip address 192.168.20.1 255.255.255.0
 no shutdown
 end
-\`\`\`
+```
 
 4. Verify the router interfaces:
 
-\`\`\`text
+```text
 show ip interface brief
-\`\`\`
+```
 
 5. From PC-A, test the local gateway:
 
-\`\`\`text
+```text
 ping 192.168.10.1
-\`\`\`
+```
 
 6. From PC-A, test the remote PC:
 
-\`\`\`text
+```text
 ping 192.168.20.10
-\`\`\`
+```
 
 7. From PC-B, test PC-A in the reverse direction.
 
@@ -78,7 +78,7 @@ The router should have both connected interfaces configured and operational. PC-
 - Confirm both router interfaces have the correct addresses and are not administratively down.
 - Check the cable and switch links.
 - Check each PC's subnet mask and default gateway.
-- Use \`show ip interface brief\` to inspect interface status.
+- Use `show ip interface brief` to inspect interface status.
 - Test the local gateway before testing the remote PC.
 
 ## Lab record
