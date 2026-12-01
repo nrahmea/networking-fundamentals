@@ -32,7 +32,7 @@ A routing table contains route information, such as:
 
 A router compares a packet's destination IP address with routes in the table. The most specific matching route is normally selected. This is called **longest-prefix match**.
 
-A default route matches destinations that have no more specific route. It is commonly written as \`0.0.0.0/0\` for IPv4 and \`::/0\` for IPv6.
+A default route matches destinations that have no more specific route. It is commonly written as `0.0.0.0/0` for IPv4 and `::/0` for IPv6.
 
 ## 5. Directly connected, static and dynamic routes
 
